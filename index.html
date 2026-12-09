@@ -22,7 +22,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <script src="theme-init.js?v=2"></script>
-    <link rel="stylesheet" href="styles.css?v=4">
+    <link rel="stylesheet" href="styles.css?v=5">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -57,14 +57,16 @@
 
             <nav id="site-nav" class="site-nav" aria-label="Main">
                 <ul>
+                    <li><a href="#doors">What I do</a></li>
                     <li><a href="#work">Work</a></li>
+                    <li><a href="#journey">Journey</a></li>
                     <li><a href="#playground">Playground</a></li>
-                    <li><a href="#about">About</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
 
             <div class="header-tools">
+                <a href="#contact" class="btn btn-primary btn-small header-cta">Hire me</a>
                 <button class="theme-toggle" type="button" aria-pressed="false">
                     <svg class="icon-sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
                     <svg class="icon-moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg>
@@ -84,11 +86,19 @@
             <div class="container hero-grid">
                 <div class="hero-text">
                     <p class="status"><span class="status-dot" aria-hidden="true"></span>Open to frontend roles in the UK and remote</p>
-                    <h1 id="hero-title" class="hero-title">I design and build interfaces people enjoy using.</h1>
+                    <h1 id="hero-title" class="hero-title">
+                        <span class="hero-hi">Hi, I'm Seun.</span>
+                        <span class="hero-iam">I am a</span>
+                        <span class="visually-hidden">frontend developer, UI designer and backend builder.</span>
+                        <span class="role-flip" id="role-flip" aria-hidden="true">
+                            <span class="role is-active">Frontend Developer</span>
+                            <span class="role">UI Designer</span>
+                            <span class="role">Backend Builder</span>
+                        </span>
+                    </h1>
                     <p class="hero-lede">
-                        I'm Seun Oriji, a frontend developer and UI designer in Neath, UK.
-                        I take products from a sketch to a live, working app. My latest,
-                        ArtSpace, is a marketplace where African artists sell their work.
+                        I design interfaces in Figma, then build them for real: React and Next.js on the front,
+                        Python and Postgres behind. Based in Neath, UK.
                     </p>
 
                     <div class="actions">
@@ -103,28 +113,96 @@
                     </ul>
                 </div>
 
-                <div class="hero-art" id="hero-art">
-                    <figure class="hero-photo">
-                        <picture>
-                            <source srcset="pic/seun-portrait.webp" type="image/webp">
-                            <img src="pic/seun-portrait.jpg" alt="Seun Oriji" width="640" height="919">
-                        </picture>
-                    </figure>
+                <figure class="hero-photo">
+                    <picture>
+                        <source srcset="pic/seun-portrait.webp" type="image/webp">
+                        <img src="pic/seun-portrait.jpg" alt="Seun Oriji" width="640" height="919">
+                    </picture>
+                    <figcaption class="photo-tag">Neath, UK</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- What I do: three doors -->
+        <section id="doors" class="stage doors-section" aria-labelledby="doors-title">
+            <div class="container">
+                <h2 id="doors-title" class="split-title">
+                    <span>Pick a door.</span>
+                    <span class="dim">Each one opens on what I do.</span>
+                </h2>
+
+                <div class="doors-grid">
+                    <div class="doors" role="tablist" aria-label="What I do">
+                        <button class="door door-frontend" type="button" role="tab" id="door-frontend" aria-selected="true" aria-controls="room-frontend">
+                            <span class="door-frame" aria-hidden="true">
+                                <span class="door-room"></span>
+                                <span class="door-leaf"><span class="door-panel"></span><span class="door-panel"></span><span class="door-knob"></span></span>
+                            </span>
+                            <span class="door-name">Frontend</span>
+                        </button>
+                        <button class="door door-backend" type="button" role="tab" id="door-backend" aria-selected="false" aria-controls="room-backend" tabindex="-1">
+                            <span class="door-frame" aria-hidden="true">
+                                <span class="door-room"></span>
+                                <span class="door-leaf"><span class="door-panel"></span><span class="door-panel"></span><span class="door-knob"></span></span>
+                            </span>
+                            <span class="door-name">Backend</span>
+                        </button>
+                        <button class="door door-design" type="button" role="tab" id="door-design" aria-selected="false" aria-controls="room-design" tabindex="-1">
+                            <span class="door-frame" aria-hidden="true">
+                                <span class="door-room"></span>
+                                <span class="door-leaf"><span class="door-panel"></span><span class="door-panel"></span><span class="door-knob"></span></span>
+                            </span>
+                            <span class="door-name">UI Design</span>
+                        </button>
+                    </div>
+
+                    <div class="rooms">
+                        <div class="room" role="tabpanel" id="room-frontend" aria-labelledby="door-frontend" tabindex="0">
+                            <h3>Frontend development</h3>
+                            <p>Fast, accessible pages that hold up on a phone as well as a big screen.</p>
+                            <ul class="checks">
+                                <li>React 19 and Next.js, with TypeScript</li>
+                                <li>HTML, CSS and Tailwind, built from design tokens</li>
+                                <li>Motion and interaction that respond to the person using them</li>
+                                <li>Keyboard support, screen readers and reduced motion</li>
+                            </ul>
+                        </div>
+                        <div class="room" role="tabpanel" id="room-backend" aria-labelledby="door-backend" tabindex="0" hidden>
+                            <h3>Backend and data</h3>
+                            <p>The part you don't see: APIs, databases and the rules that keep money and data safe.</p>
+                            <ul class="checks">
+                                <li>Python with FastAPI and Flask, and Node.js</li>
+                                <li>REST APIs with tests, sessions and sign-in</li>
+                                <li>Postgres and SQL, including locked, all-or-nothing transfers</li>
+                                <li>Deployed on Vercel with a Neon database</li>
+                            </ul>
+                        </div>
+                        <div class="room" role="tabpanel" id="room-design" aria-labelledby="door-design" tabindex="0" hidden>
+                            <h3>UI and UX design</h3>
+                            <p>I start in Figma, so the code has a clear plan to follow.</p>
+                            <ul class="checks">
+                                <li>Wireframes, flows and high-fidelity screens in Figma</li>
+                                <li>Colour palettes, type scales and spacing systems</li>
+                                <li>Components with every state: loading, empty, error and done</li>
+                                <li>Certified in UI/UX design (NCAIR, 2025)</li>
+                            </ul>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
         <!-- Work -->
-        <section id="work" class="work" aria-labelledby="work-title">
+        <section id="work" class="stage work" aria-labelledby="work-title">
             <div class="container">
-                <div class="section-head">
-                    <h2 id="work-title" class="section-title">Selected work</h2>
-                    <p class="section-intro">Products I designed and built, from a live marketplace to the practice pieces that got me there.</p>
-                </div>
+                <h2 id="work-title" class="split-title">
+                    <span>Selected work.</span>
+                    <span class="dim">Two live products, and the practice that got me there.</span>
+                </h2>
 
                 <div class="bento">
                     <!-- ArtSpace -->
-                    <article class="tile tile-artspace">
+                    <article class="tile tile-feature tile-artspace">
                         <div class="tile-text">
                             <p class="tile-tag">Live product</p>
                             <h3>ArtSpace</h3>
@@ -155,8 +233,20 @@
                         </details>
                     </article>
 
-                    <!-- Banking -->
-                    <article class="tile tile-bank">
+                    <!-- ROTEX -->
+                    <article class="tile tile-feature tile-bank">
+                        <div class="tile-text">
+                            <p class="tile-tag">Live demo</p>
+                            <h3>ROTEX, a demo digital bank</h3>
+                            <p>Open an account, pass a BVN and NIN identity check, then send money with name enquiry and receipts. Transfers lock both accounts, so a balance can never be spent twice.</p>
+                            <ul class="chips" aria-label="Built with">
+                                <li>React 19</li><li>Vite</li><li>FastAPI</li><li>SQLAlchemy</li><li>Postgres</li><li>pytest</li>
+                            </ul>
+                            <div class="tile-links">
+                                <a href="https://rotex-bank.vercel.app" class="btn btn-light" target="_blank" rel="noopener noreferrer">Try it live<span class="visually-hidden">: ROTEX demo bank</span></a>
+                                <a href="https://github.com/SeunOriji/Banking" class="link-light" target="_blank" rel="noopener noreferrer">Read the code<span class="visually-hidden">: ROTEX demo bank</span></a>
+                            </div>
+                        </div>
                         <div class="phone" aria-hidden="true">
                             <div class="phone-screen">
                                 <p class="phone-title">Verify your identity</p>
@@ -164,14 +254,6 @@
                                 <div class="phone-field"><span>BVN</span><b>•••• ••• 0937</b></div>
                                 <div class="phone-check"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Identity verified</div>
                             </div>
-                        </div>
-                        <div class="tile-text">
-                            <h3>ROTEX, a demo digital bank</h3>
-                            <p>Open an account, pass a BVN and NIN identity check, then send money with name enquiry and receipts. React on the front, FastAPI and Postgres behind, with tested transfer rules.</p>
-                            <p class="tile-links">
-                                <a href="https://rotex-bank.vercel.app" class="tile-link" target="_blank" rel="noopener noreferrer">Try it live<span class="visually-hidden">: ROTEX demo bank</span></a>
-                                <a href="https://github.com/SeunOriji/Banking" class="tile-link" target="_blank" rel="noopener noreferrer">Code on GitHub<span class="visually-hidden">: ROTEX demo bank</span></a>
-                            </p>
                         </div>
                     </article>
 
@@ -224,13 +306,54 @@
             </div>
         </section>
 
+        <!-- Journey -->
+        <section id="journey" class="stage journey" aria-labelledby="journey-title">
+            <div class="container journey-grid">
+                <div class="journey-side">
+                    <h2 id="journey-title" class="split-title">
+                        <span>Let's go back in time.</span>
+                    </h2>
+                    <p class="year-dial" id="year-dial" aria-hidden="true">2020</p>
+                    <a href="assets/Seun-Oriji-CV.pdf" class="text-link" download>Download the full CV (PDF)</a>
+                </div>
+
+                <ol class="chapters">
+                    <li class="chapter" data-year="2020">
+                        <p class="when">2020</p>
+                        <h3>Started Computer Science at Babcock University</h3>
+                        <p>A B.Sc. in Computer Science (Technology). The same year I began volunteering at Blessed Touch Orphanage Home, planning events for up to 450 people. I still do.</p>
+                    </li>
+                    <li class="chapter" data-year="2023">
+                        <p class="when">January to June 2023</p>
+                        <h3>IT Personnel, Khemsafe Institute of Technology</h3>
+                        <p>Set up and fixed the campus network, trained interns on security and documentation, and helped with teaching.</p>
+                    </li>
+                    <li class="chapter" data-year="2024">
+                        <p class="when">2024</p>
+                        <h3>Graduated from Babcock</h3>
+                        <p>My final projects were a sign-language translator using computer vision, and a React transport guide with live route data and a chatbot.</p>
+                    </li>
+                    <li class="chapter" data-year="2025">
+                        <p class="when">2025</p>
+                        <h3>National Youth Service at NITDA</h3>
+                        <p>IT support and automation at the National Information Technology Development Agency. I built internal tools that took routine work off the team. I also earned four NCAIR certificates: UI/UX Design, Web Development, Python and Data Science.</p>
+                    </li>
+                    <li class="chapter" data-year="2026">
+                        <p class="when">2026, now</p>
+                        <h3>Building from Neath, UK</h3>
+                        <p>I launched ArtSpace and ROTEX, rebuilt this site, and I'm looking for my first frontend role in the UK.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
         <!-- Playground -->
         <section id="playground" class="playground" aria-labelledby="playground-title">
             <div class="container">
-                <div class="section-head">
-                    <h2 id="playground-title" class="section-title">Playground</h2>
-                    <p class="section-intro">A few components I designed and coded. Go ahead and try them: everything here is live HTML, CSS and JavaScript.</p>
-                </div>
+                <h2 id="playground-title" class="split-title">
+                    <span>Playground.</span>
+                    <span class="dim">Small components I designed and coded. Try them.</span>
+                </h2>
 
                 <div class="play-grid">
                     <!-- Token tuner -->
@@ -296,135 +419,75 @@
             </div>
         </section>
 
-        <!-- About -->
-        <section id="about" class="about" aria-labelledby="about-title">
-            <div class="container">
-                <div class="section-head">
-                    <h2 id="about-title" class="section-title">About me</h2>
-                    <p class="section-intro">Computer Science graduate (Babcock University, 2024), now based in Neath, UK. I care about clear interfaces, fast pages and accessible design, and I'm just as happy in Figma as in the code.</p>
-                </div>
-
-                <div class="about-grid">
-                    <div class="skill-cards">
-                        <div class="skill-card skill-design">
-                            <h3>Design</h3>
-                            <p>UI and UX design in Figma, design tokens and systems, typography and colour, responsive layouts and accessibility.</p>
-                        </div>
-                        <div class="skill-card skill-build">
-                            <h3>Frontend</h3>
-                            <p>TypeScript, JavaScript, React, Next.js, HTML, CSS and Tailwind CSS, with motion and interaction done carefully.</p>
-                        </div>
-                        <div class="skill-card skill-ship">
-                            <h3>Backend and data</h3>
-                            <p>Node.js, Python, FastAPI and Flask, REST APIs, Postgres and SQL, data analysis and machine-learning basics, deployed on Vercel.</p>
-                        </div>
-                    </div>
-
-                    <div class="journey">
-                        <h3 class="journey-title">Experience</h3>
-                        <ol class="timeline">
-                            <li>
-                                <p class="when">2025</p>
-                                <h4>National Youth Service, NITDA</h4>
-                                <p>IT support and automation at the National Information Technology Development Agency. Built internal tools that took routine tasks off the team, and led research work.</p>
-                            </li>
-                            <li>
-                                <p class="when">Jan to Jun 2023</p>
-                                <h4>IT Personnel, Khemsafe Institute of Technology</h4>
-                                <p>Set up and troubleshot the campus network, trained interns on security and documentation, and assisted with teaching.</p>
-                            </li>
-                            <li>
-                                <p class="when">2020 to 2024</p>
-                                <h4>B.Sc. Computer Science (Technology), Babcock University</h4>
-                                <p>Projects included a sign-language translator using computer vision, and a React transport guide with live route data and a chatbot.</p>
-                            </li>
-                            <li>
-                                <p class="when">Since 2020</p>
-                                <h4>Programme coordination volunteer, Blessed Touch Orphanage Home</h4>
-                                <p>Plan and run events of up to 450 people: logistics, team communication and partners.</p>
-                            </li>
-                        </ol>
-
-                        <div class="certs">
-                            <h3>Certifications</h3>
-                            <ul class="chips chips-plain">
-                                <li>UI/UX Design, NCAIR 2025</li>
-                                <li>Web Development, NCAIR 2025</li>
-                                <li>Python Programming, NCAIR 2025</li>
-                                <li>Data Science, NCAIR 2025</li>
-                                <li>Soft Skills, Jobberman 2024</li>
-                                <li>B2B Leadership Masterclass 2024</li>
-                            </ul>
-                            <a href="assets/Seun-Oriji-CV.pdf" class="text-link" download>Download the full CV (PDF)</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
         <!-- Contact -->
-        <section id="contact" class="contact" aria-labelledby="contact-title">
-            <div class="container contact-grid">
-                <div class="contact-text">
-                    <h2 id="contact-title" class="contact-title">Let's build something good.</h2>
-                    <p>Hiring for a frontend or UI role, or have a project in mind? Email me, or use the form: it opens your email app with your message ready to send.</p>
+        <section id="contact" class="stage contact" aria-labelledby="contact-title">
+            <div class="container">
+                <h2 id="contact-title" class="split-title contact-title">
+                    <span>Got a role in mind?</span>
+                    <span class="dim">Let's build it together.</span>
+                </h2>
 
-                    <dl class="contact-details">
-                        <div>
-                            <dt>Email</dt>
-                            <dd>
-                                <a href="mailto:seunoriji66@gmail.com">seunoriji66@gmail.com</a>
-                                <button type="button" class="copy-btn" data-copy="seunoriji66@gmail.com">Copy</button>
-                                <span class="copy-status" role="status" aria-live="polite"></span>
-                            </dd>
+                <div class="contact-grid">
+                    <div class="contact-text">
+                        <p>Hiring for a frontend or UI role, or have a project in mind? Email me, or use the form: it opens your email app with your message ready to send.</p>
+
+                        <dl class="contact-details">
+                            <div>
+                                <dt>Email</dt>
+                                <dd>
+                                    <a href="mailto:seunoriji66@gmail.com">seunoriji66@gmail.com</a>
+                                    <button type="button" class="copy-btn" data-copy="seunoriji66@gmail.com">Copy</button>
+                                    <span class="copy-status" role="status" aria-live="polite"></span>
+                                </dd>
+                            </div>
+                            <div>
+                                <dt>Phone (UK)</dt>
+                                <dd><a href="tel:+447774753889">+44 7774 753889</a></dd>
+                            </div>
+                            <div>
+                                <dt>Phone (Nigeria)</dt>
+                                <dd><a href="tel:+2348086105335">+234 808 610 5335</a></dd>
+                            </div>
+                            <div>
+                                <dt>Location</dt>
+                                <dd>Neath, United Kingdom (UK time)</dd>
+                            </div>
+                        </dl>
+                    </div>
+
+                    <form class="contact-form" id="contact-form" novalidate>
+                        <div class="field">
+                            <label for="cf-name">Your name</label>
+                            <input type="text" id="cf-name" name="name" autocomplete="name" required>
+                            <p class="field-error" id="cf-name-error"></p>
                         </div>
-                        <div>
-                            <dt>Phone (UK)</dt>
-                            <dd><a href="tel:+447774753889">+44 7774 753889</a></dd>
+                        <div class="field">
+                            <label for="cf-email">Your email</label>
+                            <input type="email" id="cf-email" name="email" autocomplete="email" required>
+                            <p class="field-error" id="cf-email-error"></p>
                         </div>
-                        <div>
-                            <dt>Phone (Nigeria)</dt>
-                            <dd><a href="tel:+2348086105335">+234 808 610 5335</a></dd>
+                        <div class="field">
+                            <label for="cf-message">Message</label>
+                            <textarea id="cf-message" name="message" rows="5" required></textarea>
+                            <p class="field-error" id="cf-message-error"></p>
                         </div>
-                        <div>
-                            <dt>Location</dt>
-                            <dd>Neath, United Kingdom (UK time)</dd>
-                        </div>
-                    </dl>
+                        <button type="submit" class="btn btn-primary">Write the email</button>
+                        <p class="form-note" id="form-note" role="status" aria-live="polite">
+                            Opens your email app. Nothing is sent until you press send there.
+                        </p>
+                    </form>
                 </div>
-
-                <form class="contact-form" id="contact-form" novalidate>
-                    <div class="field">
-                        <label for="cf-name">Your name</label>
-                        <input type="text" id="cf-name" name="name" autocomplete="name" required>
-                        <p class="field-error" id="cf-name-error"></p>
-                    </div>
-                    <div class="field">
-                        <label for="cf-email">Your email</label>
-                        <input type="email" id="cf-email" name="email" autocomplete="email" required>
-                        <p class="field-error" id="cf-email-error"></p>
-                    </div>
-                    <div class="field">
-                        <label for="cf-message">Message</label>
-                        <textarea id="cf-message" name="message" rows="5" required></textarea>
-                        <p class="field-error" id="cf-message-error"></p>
-                    </div>
-                    <button type="submit" class="btn btn-primary">Write the email</button>
-                    <p class="form-note" id="form-note" role="status" aria-live="polite">
-                        Opens your email app. Nothing is sent until you press send there.
-                    </p>
-                </form>
             </div>
         </section>
     </main>
 
-    <footer class="site-footer">
+    <footer class="site-footer stage">
         <div class="container footer-inner">
             <p>&copy; <span id="year">2026</span> Oluwaseun Oriji. Designed and built by me.</p>
             <a href="#top" class="text-link">Back to top</a>
         </div>
     </footer>
 
-    <script src="script.js?v=4" defer></script>
+    <script src="script.js?v=5" defer></script>
 </body>
 </html>

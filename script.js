@@ -49,9 +49,18 @@ if (themeToggle) {
     });
 }
 
-// ---------- Header border once scrolled ----------
+// ---------- Header: border once scrolled, dark while over the dark stage ----------
 const header = document.querySelector(".site-header");
-const onScroll = () => header && header.classList.toggle("is-scrolled", window.scrollY > 8);
+let headerFrame = 0;
+const onScroll = () => {
+    if (!header || headerFrame) return;
+    headerFrame = requestAnimationFrame(() => {
+        headerFrame = 0;
+        header.classList.toggle("is-scrolled", window.scrollY > 8);
+        const below = document.elementFromPoint(window.innerWidth / 2, header.offsetHeight + 2);
+        header.classList.toggle("on-stage", Boolean(below && below.closest(".stage")));
+    });
+};
 window.addEventListener("scroll", onScroll, { passive: true });
 onScroll();
 
@@ -102,6 +111,87 @@ if ("IntersectionObserver" in window && sections.length) {
     watched.forEach((section) => observer.observe(section));
 }
 
+// ---------- Hero: flip through job titles ----------
+const roles = [...document.querySelectorAll("#role-flip .role")];
+if (roles.length > 1 && !reduceMotion) {
+    let current = 0;
+    setInterval(() => {
+        if (document.hidden) return;
+        const leaving = roles[current];
+        current = (current + 1) % roles.length;
+        leaving.classList.remove("is-active");
+        leaving.classList.add("is-leaving");
+        roles[current].classList.add("is-active");
+        setTimeout(() => leaving.classList.remove("is-leaving"), 550);
+    }, 2600);
+}
+
+// ---------- What I do: doors work as tabs ----------
+const doors = [...document.querySelectorAll(".door[role='tab']")];
+
+function openDoor(door, focus) {
+    doors.forEach((other) => {
+        const selected = other === door;
+        other.setAttribute("aria-selected", String(selected));
+        other.tabIndex = selected ? 0 : -1;
+        document.getElementById(other.getAttribute("aria-controls")).hidden = !selected;
+    });
+    if (focus) door.focus();
+}
+
+doors.forEach((door, index) => {
+    door.addEventListener("click", () => openDoor(door, false));
+    door.addEventListener("keydown", (event) => {
+        const moves = { ArrowRight: index + 1, ArrowLeft: index - 1, Home: 0, End: doors.length - 1 };
+        if (!(event.key in moves)) return;
+        event.preventDefault();
+        openDoor(doors[(moves[event.key] + doors.length) % doors.length], true);
+    });
+});
+
+// ---------- Journey: the year follows the chapter in view ----------
+const dial = document.querySelector("#year-dial");
+const chapters = [...document.querySelectorAll(".chapter[data-year]")];
+
+if (dial && chapters.length) {
+    let shown = Number(chapters[0].dataset.year);
+    let frame = 0;
+
+    const showYear = (target) => {
+        cancelAnimationFrame(frame);
+        if (reduceMotion) {
+            shown = target;
+            dial.textContent = String(target);
+            return;
+        }
+        const from = shown;
+        const start = performance.now();
+        const step = (now) => {
+            const t = Math.min((now - start) / 600, 1);
+            shown = Math.round(from + (target - from) * (1 - Math.pow(1 - t, 3)));
+            dial.textContent = String(shown);
+            if (t < 1) frame = requestAnimationFrame(step);
+        };
+        frame = requestAnimationFrame(step);
+    };
+
+    // The active chapter is the last one whose top has passed the middle of the screen.
+    let active = null;
+    let chapterFrame = 0;
+    const update = () => {
+        chapterFrame = 0;
+        const line = window.innerHeight * 0.55;
+        const chapter = chapters.filter((c) => c.getBoundingClientRect().top < line).pop() || chapters[0];
+        if (chapter === active) return;
+        active = chapter;
+        chapters.forEach((other) => other.classList.toggle("is-active", other === chapter));
+        showYear(Number(chapter.dataset.year));
+    };
+    const queue = () => { if (!chapterFrame) chapterFrame = requestAnimationFrame(update); };
+    window.addEventListener("scroll", queue, { passive: true });
+    window.addEventListener("resize", queue);
+    update();
+}
 
 // ---------- Noise canceller tile ----------
 const noiseSwitch = document.querySelector("#noise-switch");
