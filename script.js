@@ -1,4 +1,4 @@
-// Seun Oriji portfolio: theme, menu, section highlight, stickers, playground, contact.
+// Seun Oriji portfolio: theme, menu, section highlight, playground, contact.
 
 const CONTACT_EMAIL = "seunoriji66@gmail.com";
 const root = document.documentElement;
@@ -86,10 +86,12 @@ const sections = navLinks.map((link) => document.querySelector(link.getAttribute
 
 if ("IntersectionObserver" in window && sections.length) {
     const visible = new Map();
+    const watched = [document.querySelector("#intro"), ...sections].filter(Boolean);
     const observer = new IntersectionObserver(
         (entries) => {
             entries.forEach((entry) => visible.set(entry.target.id, entry.isIntersecting));
-            const current = sections.find((section) => visible.get(section.id));
+            // The hero is watched too, so nothing is highlighted while you're on the intro.
+            const current = watched.find((section) => visible.get(section.id));
             navLinks.forEach((link) => {
                 if (current && link.getAttribute("href") === `#${current.id}`) link.setAttribute("aria-current", "true");
                 else link.removeAttribute("aria-current");
@@ -97,43 +99,9 @@ if ("IntersectionObserver" in window && sections.length) {
         },
         { rootMargin: "-45% 0px -50% 0px" }
     );
-    sections.forEach((section) => observer.observe(section));
+    watched.forEach((section) => observer.observe(section));
 }
 
-// ---------- Draggable hero stickers ----------
-document.querySelectorAll(".sticker").forEach((sticker) => {
-    let startX = 0, startY = 0, baseX = 0, baseY = 0, dragging = false;
-
-    sticker.addEventListener("pointerdown", (event) => {
-        dragging = true;
-        sticker.setPointerCapture(event.pointerId);
-        sticker.classList.add("is-dragging");
-        startX = event.clientX;
-        startY = event.clientY;
-        baseX = parseFloat(sticker.style.getPropertyValue("--dx")) || 0;
-        baseY = parseFloat(sticker.style.getPropertyValue("--dy")) || 0;
-        sticker.style.animation = "none"; // stop the entrance pop from fighting the drag
-    });
-
-    sticker.addEventListener("pointermove", (event) => {
-        if (!dragging) return;
-        sticker.style.setProperty("--dx", `${baseX + event.clientX - startX}px`);
-        sticker.style.setProperty("--dy", `${baseY + event.clientY - startY}px`);
-    });
-
-    const stop = () => {
-        dragging = false;
-        sticker.classList.remove("is-dragging");
-    };
-    sticker.addEventListener("pointerup", stop);
-    sticker.addEventListener("pointercancel", stop);
-
-    // Double-click puts a sticker back where it started.
-    sticker.addEventListener("dblclick", () => {
-        sticker.style.setProperty("--dx", "0px");
-        sticker.style.setProperty("--dy", "0px");
-    });
-});
 
 // ---------- Noise canceller tile ----------
 const noiseSwitch = document.querySelector("#noise-switch");
@@ -158,7 +126,7 @@ if (tuner && radius) {
     document.querySelectorAll("input[name='accent']").forEach((input) => {
         input.addEventListener("change", () => tuner.setAttribute("data-accent", input.value));
     });
-    tuner.setAttribute("data-accent", "cobalt");
+    tuner.setAttribute("data-accent", "teal");
 }
 
 // ---------- Playground: save button ----------

@@ -4,7 +4,7 @@ A single-page static site: `index.html`, `styles.css`, `script.js` and `theme-in
 
 ## Sections
 
-- **Hero:** headline, short intro, CV and profile links, and a portrait with draggable stickers (double-click a sticker to put it back).
+- **Hero:** headline, short intro, CV and profile links, and a portrait.
 - **Selected work:** a bento grid. ArtSpace leads; the Banking tile has a phone mock-up drawn in CSS, and the noise-canceller tile has a working noise-reduction switch.
 - **Playground:** live components: a card tuner (corner radius and accent colour), a save button with loading and done states, a like button, and the site's colour tokens (click to copy).
 - **About:** skills, experience and certifications, taken from the CV in `assets/Seun-Oriji-CV.pdf`.
@@ -27,7 +27,7 @@ Then open http://localhost:5510. Opening `index.html` directly also works, apart
 - **CV:** replace `assets/Seun-Oriji-CV.pdf` and keep the same file name, or change both links in `index.html`.
 - **New project:** copy one `<li class="project">` block in the "More projects" list.
 - **Contact email:** it appears in `index.html` (twice) and in `CONTACT_EMAIL` at the top of `script.js`.
-- **Colours and type:** the CSS variables at the top of `styles.css` (`[data-theme="dark"]` holds the dark theme). Fonts are Bricolage Grotesque and Instrument Sans from Google Fonts.
+- **Colours and type:** the CSS variables at the top of `styles.css` (`[data-theme="dark"]` holds the dark theme). The palette is mist, white, midnight and slate with one deep-teal accent and amber for small highlights. The font is Schibsted Grotesk from Google Fonts.
 
 ## Publishing
 
