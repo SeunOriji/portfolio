@@ -30,4 +30,6 @@ Then open http://localhost:5510. Opening `index.html` directly also works, apart
 
 ## Publishing
 
-All links are relative, so the folder can be served from any static host as it is: GitHub Pages, Netlify or Vercel.
+Live at https://seun-oriji-portfolio.vercel.app (Vercel project `seunorijis-projects/seun-oriji-portfolio`).
+
+The project is connected to this GitHub repo: every push to `main` deploys to production, and pushes to other branches get a preview URL. `.vercelignore` keeps the unused original images and this README out of the upload.
