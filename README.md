@@ -30,7 +30,7 @@ Then open http://localhost:5510. Opening `index.html` directly also works, apart
 - **CV:** replace `assets/Seun-Oriji-CV.pdf` and keep the same file name, or change both links in `index.html`.
 - **New project:** copy one `<article class="tile">` block in the work section.
 - **Contact email:** it appears in `index.html` (twice) and in `CONTACT_EMAIL` at the top of `script.js`.
-- **Colours and type:** the CSS variables at the top of `styles.css` (`[data-theme="dark"]` holds the dark theme, `.stage` the dark sections). The palette is mist, white, midnight and slate with one deep-teal accent and amber for small highlights. The font is Schibsted Grotesk from Google Fonts.
+- **Colours and type:** the CSS variables at the top of `styles.css` (`[data-theme="dark"]` holds the dark theme, `.stage` the dark sections). The palette follows a 60 / 30 / 10 rule: a green-black base (`#0A1316`), cream in the middle (`#E2D5BF`) and one teal pop (`#0B6F7A` on cream, `#2BB3BF` on the dark). The font is Schibsted Grotesk from Google Fonts.
 
 ## Publishing
 
