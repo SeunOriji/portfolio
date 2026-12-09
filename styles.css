@@ -55,6 +55,7 @@ body {
 }
 
 img { display: block; max-width: 100%; height: auto; }
+picture { display: block; }
 
 h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
 
