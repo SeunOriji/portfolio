@@ -14,6 +14,10 @@ The hero is light (or dark, with the theme switch). Every section after it sits 
 - **Contact:** a two-tone heading, email (with a copy button), phone and location. The form checks the fields, then opens the visitor's email app with the message filled in (`mailto:`). No form service or account is needed.
 - **Light and dark themes:** the toggle in the header; the choice is remembered.
 
+## Analytics
+
+`analytics.js` sends visits to PostHog (EU region, project key in the file; it's a public key). It runs only on the live domain, uses no cookies or browser storage (`persistence: "memory"`), and goes through `/ingest`, a rewrite in `vercel.json`, so the Content-Security-Policy stays `'self'`. Named events: `door_opened`, `cv_downloaded`, `project_link_clicked`, `email_link_clicked`.
+
 ## Run it locally
 
 From this folder:
