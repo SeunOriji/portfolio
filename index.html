@@ -1,422 +1,315 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Oluwaseun Deborah Oriji - Fullstack Developer, Project Manager, Graphic Designer & Data Analyst Portfolio" />
-    <title>Seun Oriji | FullStack Developer Portfolio</title>
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seun Oriji | Developer</title>
+    <meta name="description" content="Oluwaseun (Seun) Oriji builds web applications end to end, from the database to the interface. Creator of ArtSpace, a marketplace for African artists.">
+    <meta name="theme-color" content="#14213D">
+    <meta property="og:title" content="Seun Oriji | Developer">
+    <meta property="og:description" content="Web applications built end to end. Creator of ArtSpace, a marketplace for African artists.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="pic/artspace.jpg">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314213D'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-weight='700' fill='%23D9B45A' text-anchor='middle'%3ESO%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-    <!-- Navigation Header -->
-    <header class="header">
-        <a href="#home" class="logo">
-            <span>Seun Oriji</span>
-        </a>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-        <nav>
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a href="#top" class="wordmark">Seun Oriji</a>
 
-        <i class="fa-solid fa-bars" id="menu-icon"></i>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+                <span class="menu-toggle-bars" aria-hidden="true"></span>
+                <span class="visually-hidden">Menu</span>
+            </button>
 
-        <a href="https://github.com/seunoriji" target="_blank" rel="noopener noreferrer" class="visit-btn">
-            <i class="fa-brands fa-github"></i> Visit GitHub
-        </a>
-    </header>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="greeting">
-                    <h2>Hi, I'm</h2>
-                </div>
-                <h1 class="name">Oluwaseun Deborah Oriji</h1>
-                <p class="tagline">Fullstack Developer, Data Analyst & Creative Designer</p>
-                <p class="description">
-                    I craft beautiful, functional digital experiences that blend creativity with cutting-edge technology. 
-                    Specializing in responsive web design, project management, and data-driven solutions.
-                </p>
-
-                <div class="btn-group">
-                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
-                    <a href="/assets/PROFESSIONAL CV.pdf" download class="btn btn-secondary">
-                        <i class="fa-solid fa-download"></i> Download CV
-                    </a>
-                </div>
-
-                <div class="socials">
-                    <a href="https://github.com/seunoriji" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-                        <i class="fa-brands fa-github"></i>
-                    </a>
-                    <a href="https://linkedin.com/in/seunoriji" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-                        <i class="fa-brands fa-linkedin"></i>
-                    </a>
-                    <a href="https://instagram.com/seunoriji" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-                        <i class="fa-brands fa-instagram"></i>
-                    </a>
-                </div>
-            </div>
-
-            <div class="hero-image">
-                <div class="image-wrapper">
-                    <img src="pic/seun.jpeg" alt="Oluwaseun Deborah Oriji" />
-                    <div class="image-decoration"></div>
-                </div>
-            </div>
-        </div>
-
-        <div class="scroll-indicator">
-            <span>Scroll Down</span>
-            <i class="fa-solid fa-chevron-down"></i>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="section-header">
-            <h2 class="section-title">About Me</h2>
-            <p class="section-subtitle">Get to know me better</p>
-        </div>
-
-        <div class="about-content">
-            <div class="about-text">
-                <p>
-                    With 5 years of experience in frontend development, I specialize in creating responsive, 
-                    user-centric web applications that not only look stunning but perform flawlessly. My background 
-                    spans across multiple disciplines including project management, graphic design, Artificial Intelligence and data analysis, 
-                    giving me a unique perspective on digital solutions.
-                </p>
-                <p>
-                    I'm passionate about clean code, modern design principles, and creating seamless user experiences. 
-                    Whether it's building a complex web application or designing an intuitive interface, I bring 
-                    creativity, technical expertise, and attention to detail to every project.
-                </p>
-
-                <div class="skills-tags">
-                    <span class="tag">HTML5</span>
-                    <span class="tag">CSS3</span>
-                    <span class="tag">Tailwind CSS</span>
-                    <span class="tag">JavaScript</span>
-                    <span class="tag">React</span>
-                    <span class="tag">Python</span>
-                    <span class="tag">TypeScript</span>
-                    <span class="tag">Responsive Design</span>
-                    <span class="tag">UI/UX</span>
-                    <span class="tag">Git</span>
-                    <span class="tag">Figma</span>
-                </div>
-            </div>
-
-            <div class="about-stats">
-                <div class="stat-item">
-                    <h3>5+</h3>
-                    <p>Years Experience</p>
-                </div>
-                <div class="stat-item">
-                    <h3>50+</h3>
-                    <p>Projects Completed</p>
-                </div>
-                <div class="stat-item">
-                    <h3>30+</h3>
-                    <p>Happy Clients</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="experience">
-        <div class="section-header">
-            <h2 class="section-title">Experience</h2>
-            <p class="section-subtitle">What I bring to the table</p>
-        </div>
-
-        <div class="experience-container">
-            <div class="experience-grid">
-                <div class="experience-card">
-                    <div class="card-icon">
-                        <i class="fa-solid fa-code"></i>
-                    </div>
-                    <h3>Frontend Development</h3>
-                    <span class="duration">5 years</span>
-                    <p>
-                        I specialize in building responsive, user-friendly websites with clean, maintainable code. 
-                        With a strong eye for design and a focus on performance, I create seamless digital experiences 
-                        using HTML, CSS, JavaScript, React, Typescript and modern frameworks. Whether it's a landing page or a full web 
-                        application, I bring ideas to life on the screen.
-                    </p>
-                </div>
-
-                <div class="experience-card">
-                    <div class="card-icon">
-                        <i class="fa-solid fa-list-check"></i>
-                    </div>
-                    <h3>Project Management</h3>
-                    <span class="duration">5 years</span>
-                    <p>
-                        I lead projects from concept to completion, ensuring goals are met on time and within scope. 
-                        With a strong focus on communication, collaboration, and problem-solving, I coordinate 
-                        cross-functional teams, manage timelines, and keep stakeholders aligned. My goal is to deliver 
-                        successful outcomes while maintaining clarity and momentum throughout every stage.
-                    </p>
-                </div>
-
-                <div class="experience-card">
-                    <div class="card-icon">
-                        <i class="fa-solid fa-palette"></i>
-                    </div>
-                    <h3>Graphic Design</h3>
-                    <span class="duration">5 years</span>
-                    <p>
-                        I craft visually compelling designs that communicate ideas with clarity and impact. From 
-                        branding and marketing materials to digital assets, I combine creativity with strategy to 
-                        bring concepts to life. With a strong eye for typography, color, and layout, I create designs 
-                        that are both beautiful and functional.
-                    </p>
-                </div>
-
-                <div class="experience-card">
-                    <div class="card-icon">
-                        <i class="fa-solid fa-chart-line"></i>
-                    </div>
-                    <h3>Data Analysis</h3>
-                    <span class="duration">5 years</span>
-                    <p>
-                        I transform raw data into meaningful insights that drive informed decisions. By collecting, 
-                        cleaning, and analyzing data, I uncover trends and patterns that help optimize performance 
-                        and strategy. Using tools like Excel, SQL, and Python, I turn numbers into narratives that 
-                        make sense and create value.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="section-header">
-            <h2 class="section-title">Recent Projects</h2>
-            <p class="section-subtitle">Check out my latest work</p>
-        </div>
-
-        <div class="projects-grid">
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="pic/Blue.png" alt="Web Design & Development Course Landing Page" />
-                    <div class="project-overlay">
-                        <div class="project-links">
-                            <a href="https://seunoriji.github.io/project-x" target="_blank" rel="noopener noreferrer" class="project-link">
-                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
-                            </a>
-                            <a href="https://github.com/seunoriji/project-x" target="_blank" rel="noopener noreferrer" class="project-link">
-                                <i class="fa-brands fa-github"></i> GitHub
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-content">
-                    <h3>Web Development Course</h3>
-                    <p>
-                        A modern, responsive landing page for a web design and development course. Features clean 
-                        UI, smooth animations, and an intuitive user experience designed to engage and convert visitors.
-                    </p>
-                    <div class="project-tags">
-                        <span class="tag">HTML5</span>
-                        <span class="tag">CSS3</span>
-                        <span class="tag">JavaScript</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="pic/music.png" alt="Music Academy Sign Up Platform" />
-                    <div class="project-overlay">
-                        <div class="project-links">
-                            <a href="https://github.com/SeunOriji/Music" target="_blank" rel="noopener noreferrer" class="project-link">
-                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
-                            </a>
-                            <a href="https://github.com/SeunOriji/Music" target="_blank" rel="noopener noreferrer" class="project-link">
-                                <i class="fa-brands fa-github"></i> GitHub
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-content">
-                    <h3>Music Academy Platform</h3>
-                    <p>
-                        An elegant registration platform for a music academy with form validation, dynamic instrument 
-                        selection, and a beautiful immersive background design that captures the essence of music.
-                    </p>
-                    <div class="project-tags">
-                        <span class="tag">HTML5</span>
-                        <span class="tag">CSS3</span>
-                        <span class="tag">Forms</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="pic/Tesla.png" alt="Tesla websoite Replica" />
-                    <div class="project-overlay">
-                        <div class="project-links">
-                            <a href="https://github.com/SeunOriji/Tesla-Copy" target="_blank" rel="noopener noreferrer" class="project-link">
-                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
-                            </a>
-                            <a href="https://github.com/SeunOriji/Tesla-Copy" target="_blank" rel="noopener noreferrer" class="project-link">
-                                <i class="fa-brands fa-github"></i> GitHub
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-content">
-                    <h3>Tesla Dashboard Replica</h3>
-                    <p>
-                        A replica of the Tesla website's dashboard section showcasing responsive design, smooth scrolling, and interaction that mimics the original user experience with a focus on clean code and modern design prinsiples.
-                    <div class="project-tags">
-                        <span class="tag">HTML5</span>
-                        <span class="tag">CSS3</span>
-                        <span class="tag">Dashboard</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="view-more">
-            <a href="https://github.com/seunoriji" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                View All Projects on GitHub
-            </a>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="section-header">
-            <h2 class="section-title">Get In Touch</h2>
-            <p class="section-subtitle">Let's work together on your next project</p>
-        </div>
-
-        <div class="contact-container">
-            <div class="contact-info">
-                <h3>Let's Connect</h3>
-                <p>
-                    I'm always interested in hearing about new projects and opportunities. 
-                    Whether you have a question or just want to say hi, feel free to reach out!
-                </p>
-
-                <div class="contact-details">
-                    <div class="contact-item">
-                        <i class="fa-solid fa-envelope"></i>
-                        <a href="mailto:seunoriji66@gmail.com">seunoriji@gmail.com</a>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fa-solid fa-phone"></i>
-                        <a href="tel:+234 808610533">+234 8086105335</a>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fa-solid fa-location-dot"></i>
-                        <span>Abuja, Nigeria</span>
-                    </div>
-                </div>
-
-                <div class="social-links">
-                    <a href="https://github.com/seunoriji" target="_blank" rel="noopener noreferrer">
-                        <i class="fa-brands fa-github"></i>
-                    </a>
-                    <a href="https://linkedin.com/in/seunoriji" target="_blank" rel="noopener noreferrer">
-                        <i class="fa-brands fa-linkedin"></i>
-                    </a>
-                    <a href="https://instagram.com/seunoriji" target="_blank" rel="noopener noreferrer">
-                        <i class="fa-brands fa-instagram"></i>
-                    </a>
-                    <a href="https://twitter.com/seunoriji" target="_blank" rel="noopener noreferrer">
-                        <i class="fa-brands fa-twitter"></i>
-                    </a>
-                </div>
-            </div>
-
-            <form class="contact-form" id="contactForm">
-                <div class="form-group">
-                    <label for="name">Your Name</label>
-                    <input type="text" id="name" name="name"/>
-                </div>
-
-                <div class="form-group">
-                    <label for="email">Your Email</label>
-                    <input type="email" id="email" name="email" />
-                </div>
-
-                <div class="form-group">
-                    <label for="subject">Subject</label>
-                    <input type="text" id="subject" name="subject"/>
-                </div>
-
-                <div class="form-group">
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message" rows="5"></textarea>
-                </div>
-
-                <button type="submit" class="btn btn-primary btn-submit">
-                    <span>Send Message</span>
-                    <i class="fa-solid fa-paper-plane"></i>
-                </button>
-            </form>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-brand">
-                <h3>Seun Oriji</h3>
-                <p>FullStack Developer, Data Analyst & Creative Designer</p>
-            </div>
-
-            <nav class="footer-nav">
-                <h4>Quick Links</h4>
+            <nav id="site-nav" class="site-nav" aria-label="Main">
                 <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#skills">Skills</a></li>
                     <li><a href="#experience">Experience</a></li>
-                    <li><a href="#projects">Projects</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
+        </div>
+    </header>
 
-            <div class="footer-social">
-                <h4>Follow Me</h4>
-                <div class="social-icons">
-                    <a href="https://github.com/seunoriji" target="_blank" rel="noopener noreferrer">
-                        <i class="fa-brands fa-github"></i>
+    <main id="main">
+        <!-- Intro -->
+        <section class="intro" aria-labelledby="intro-title">
+            <div class="container intro-grid">
+                <div class="intro-text">
+                    <h1 id="intro-title" class="intro-name">Oluwaseun<br>Oriji</h1>
+                    <p class="intro-lede">
+                        I build web applications end to end, from the database to the screen people use.
+                        My latest is ArtSpace, a marketplace where African artists sell their work and
+                        collectors buy it.
+                    </p>
+                    <p class="intro-detail">
+                        Computer Science graduate (Babcock University, 2024) based in Abuja, Nigeria.
+                        I work in TypeScript, React and Python, and I'm open to developer roles and freelance projects.
+                    </p>
+
+                    <div class="actions">
+                        <a href="#work" class="btn btn-primary">See my work</a>
+                        <a href="assets/Seun-Oriji-CV.pdf" class="btn btn-ghost" download>Download CV (PDF)</a>
+                    </div>
+
+                    <ul class="profile-links" aria-label="Profiles">
+                        <li>
+                            <a href="https://github.com/SeunOriji" target="_blank" rel="noopener noreferrer">
+                                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+                                GitHub
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com/in/oluwaseun-oriji-782288360/" target="_blank" rel="noopener noreferrer">
+                                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2ZM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2ZM7.1 20.5H3.5V9h3.6v11.5ZM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0Z"/></svg>
+                                LinkedIn
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:seunoriji66@gmail.com">
+                                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5h20v14H2V5Zm2 2v.3l8 5.3 8-5.3V7H4Zm16 2.7-8 5.3-8-5.3V17h16V9.7Z"/></svg>
+                                Email
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <figure class="portrait">
+                    <img src="pic/seun-portrait.jpg" alt="Seun Oriji" width="640" height="919">
+                </figure>
+            </div>
+        </section>
+
+        <!-- Featured project -->
+        <section id="work" class="feature" aria-labelledby="feature-title">
+            <div class="container">
+                <h2 class="section-title section-title-light">Selected work</h2>
+
+                <article class="feature-grid">
+                    <a class="browser" href="https://art-space-two.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open the live ArtSpace site (opens in a new tab)">
+                        <span class="browser-bar" aria-hidden="true">
+                            <span class="browser-dots"><i></i><i></i><i></i></span>
+                            <span class="browser-url">art-space-two.vercel.app</span>
+                        </span>
+                        <img src="pic/artspace.jpg" alt="The ArtSpace home page: a dark page with the headline 'Where African art finds its global voice' beside a featured artwork" width="800" height="505" loading="lazy">
                     </a>
-                    <a href="https://linkedin.com/in/seunoriji" target="_blank" rel="noopener noreferrer">
-                        <i class="fa-brands fa-linkedin"></i>
-                    </a>
-                    <a href="https://instagram.com/seunoriji" target="_blank" rel="noopener noreferrer">
-                        <i class="fa-brands fa-instagram"></i>
-                    </a>
+
+                    <div class="feature-text">
+                        <h3 id="feature-title" class="feature-name">ArtSpace</h3>
+                        <p class="feature-summary">
+                            A marketplace where African artists show and sell their work, take commissions
+                            and run events, and where collectors discover and buy it. Live and in use.
+                        </p>
+
+                        <h4 class="feature-sub">What I built</h4>
+                        <ul class="feature-list">
+                            <li>Two signed-in areas, one for artists and one for collectors, with portfolios, a marketplace, commissions, events and messaging.</li>
+                            <li>The backend in the same Next.js app: server actions over a Postgres database, with SQL migrations.</li>
+                            <li>Accounts and sign-in with Clerk, artist verification with private document uploads, and file storage for photos and video.</li>
+                            <li>Deployment on Vercel, with each area's data kept in sync with the server while the tab is open.</li>
+                        </ul>
+
+                        <ul class="stack" aria-label="Built with">
+                            <li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>Tailwind CSS</li><li>Neon Postgres</li><li>Clerk</li><li>Vercel Blob</li>
+                        </ul>
+
+                        <div class="actions">
+                            <a href="https://art-space-two.vercel.app" class="btn btn-gold" target="_blank" rel="noopener noreferrer">Open the live site</a>
+                            <a href="https://github.com/SeunOriji/ArtSpace" class="btn btn-ghost-light" target="_blank" rel="noopener noreferrer">Read the code</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- More projects -->
+        <section class="projects" aria-labelledby="projects-title">
+            <div class="container">
+                <h2 id="projects-title" class="section-title">More projects</h2>
+
+                <ul class="project-list">
+                    <li class="project">
+                        <div class="project-thumb project-thumb-text" aria-hidden="true"><span>KYC</span></div>
+                        <div class="project-body">
+                            <h3>Banking app with KYC checks</h3>
+                            <p>An API for registration, sign-in with hashed passwords and tokens, and a simulated Know Your Customer check against demo NIN and BVN numbers. User records and KYC status live in Postgres, with schema changes managed as migrations.</p>
+                            <p class="project-stack">Python, FastAPI, SQLAlchemy, Alembic, PostgreSQL, JWT</p>
+                        </div>
+                        <a class="project-link" href="https://github.com/SeunOriji/Banking" target="_blank" rel="noopener noreferrer">Code on GitHub<span class="visually-hidden">: Banking app</span></a>
+                    </li>
+
+                    <li class="project">
+                        <div class="project-thumb project-thumb-text" aria-hidden="true"><svg class="wave" viewBox="0 0 120 40"><path d="M0 20h14l4-12 5 24 5-18 4 12 4-6h14l3-3 3 6 3-3h60" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+                        <div class="project-body">
+                            <h3>Real-time noise canceller</h3>
+                            <p>A desktop app that cleans background noise out of a live microphone and passes it to a virtual mic, so calls in Zoom, Discord or OBS sound clearer. Audio runs on its own thread so the window stays responsive.</p>
+                            <p class="project-stack">Python, Tkinter, sounddevice, noisereduce, NumPy</p>
+                        </div>
+                        <a class="project-link" href="https://github.com/SeunOriji/Noise-cancellation-tool" target="_blank" rel="noopener noreferrer">Code on GitHub<span class="visually-hidden">: noise canceller</span></a>
+                    </li>
+
+                    <li class="project">
+                        <img class="project-thumb" src="pic/tesla-replica.jpg" alt="" width="1200" height="586" loading="lazy">
+                        <div class="project-body">
+                            <h3>Car maker landing page study</h3>
+                            <p>A recreation of a car manufacturer's landing page, built to practise full-screen hero sections, layout and responsive behaviour in plain HTML and CSS.</p>
+                            <p class="project-stack">HTML, CSS</p>
+                        </div>
+                        <a class="project-link" href="https://github.com/SeunOriji/Tesla-Copy" target="_blank" rel="noopener noreferrer">Code on GitHub<span class="visually-hidden">: landing page study</span></a>
+                    </li>
+
+                    <li class="project">
+                        <img class="project-thumb" src="pic/music-academy.jpg" alt="" width="1200" height="560" loading="lazy">
+                        <div class="project-body">
+                            <h3>Music academy sign-up</h3>
+                            <p>Registration and login pages for a music academy, focused on form layout and a full-bleed illustrated background.</p>
+                            <p class="project-stack">HTML, CSS</p>
+                        </div>
+                        <a class="project-link" href="https://github.com/SeunOriji/Music" target="_blank" rel="noopener noreferrer">Code on GitHub<span class="visually-hidden">: music academy sign-up</span></a>
+                    </li>
+                </ul>
+
+                <p class="more">
+                    Everything else is on <a href="https://github.com/SeunOriji" target="_blank" rel="noopener noreferrer">my GitHub profile</a>.
+                </p>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="skills" aria-labelledby="skills-title">
+            <div class="container">
+                <h2 id="skills-title" class="section-title">Skills</h2>
+
+                <div class="skills-grid">
+                    <div class="skill-group">
+                        <h3>Building for the web</h3>
+                        <p>TypeScript, JavaScript, React, Next.js, Node.js, HTML and CSS, Tailwind CSS, REST APIs, Postgres and SQL.</p>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Python, data and AI</h3>
+                        <p>Python, Flask and FastAPI, data collection and cleaning, model training and evaluation, data visualisation, and connecting apps to AI model APIs.</p>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Design and delivery</h3>
+                        <p>UI and UX design in Figma, Git and GitHub, deployment on Vercel, technical writing, and coordinating teams and events.</p>
+                    </div>
                 </div>
             </div>
-        </div>
+        </section>
 
-        <div class="footer-bottom">
-            <p>&copy; 2025 Seun Oriji. All rights reserved.</p>
+        <!-- Experience -->
+        <section id="experience" class="experience" aria-labelledby="experience-title">
+            <div class="container experience-grid">
+                <div>
+                    <h2 id="experience-title" class="section-title">Experience</h2>
+
+                    <ol class="timeline">
+                        <li>
+                            <p class="when">2025</p>
+                            <h3>National Youth Service, National Information Technology Development Agency (NITDA)</h3>
+                            <p>IT support and automation during national service. Built internal tools that took routine tasks off the team, and led research work.</p>
+                        </li>
+                        <li>
+                            <p class="when">Jan – Jun 2023</p>
+                            <h3>IT Personnel, Khemsafe Institute of Technology</h3>
+                            <p>Set up and troubleshot the campus network, trained interns on security practice and documentation, and assisted with teaching.</p>
+                        </li>
+                        <li>
+                            <p class="when">2020 – 2024</p>
+                            <h3>B.Sc. Computer Science (Technology), Babcock University</h3>
+                            <p>Final-year and course projects included a sign-language translator using computer vision, and a local transport guide in React with live route data and a chatbot.</p>
+                        </li>
+                        <li>
+                            <p class="when">Since 2020</p>
+                            <h3>Programme coordination volunteer, Blessed Touch Orphanage Home</h3>
+                            <p>Plan and run events of up to 450 people: logistics, team communication and working with partners.</p>
+                        </li>
+                    </ol>
+                </div>
+
+                <aside class="certs" aria-labelledby="certs-title">
+                    <h3 id="certs-title">Certifications</h3>
+                    <ul>
+                        <li>Python Programming, NCAIR, 2025</li>
+                        <li>Data Science, NCAIR, 2025</li>
+                        <li>UI/UX Design, NCAIR, 2025</li>
+                        <li>Web Development, NCAIR, 2025</li>
+                        <li>Soft Skills, Jobberman, 2024</li>
+                        <li>B2B Leadership Masterclass, 2024</li>
+                    </ul>
+                    <a href="assets/Seun-Oriji-CV.pdf" class="text-link" download>Download the full CV (PDF)</a>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="contact" aria-labelledby="contact-title">
+            <div class="container contact-grid">
+                <div class="contact-text">
+                    <h2 id="contact-title" class="section-title section-title-light">Let's work together</h2>
+                    <p>Have a role, a project or a question? Email me directly, or use the form: it opens your email app with your message ready to send.</p>
+
+                    <dl class="contact-details">
+                        <div>
+                            <dt>Email</dt>
+                            <dd>
+                                <a href="mailto:seunoriji66@gmail.com" id="email-address">seunoriji66@gmail.com</a>
+                                <button type="button" class="copy-btn" data-copy="seunoriji66@gmail.com">Copy</button>
+                                <span class="copy-status" role="status" aria-live="polite"></span>
+                            </dd>
+                        </div>
+                        <div>
+                            <dt>Phone</dt>
+                            <dd><a href="tel:+2348086105335">+234 808 610 5335</a></dd>
+                        </div>
+                        <div>
+                            <dt>Location</dt>
+                            <dd>Abuja, Nigeria (WAT, UTC+1)</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <form class="contact-form" id="contact-form" novalidate>
+                    <div class="field">
+                        <label for="cf-name">Your name</label>
+                        <input type="text" id="cf-name" name="name" autocomplete="name" required>
+                        <p class="field-error" id="cf-name-error"></p>
+                    </div>
+                    <div class="field">
+                        <label for="cf-email">Your email</label>
+                        <input type="email" id="cf-email" name="email" autocomplete="email" required>
+                        <p class="field-error" id="cf-email-error"></p>
+                    </div>
+                    <div class="field">
+                        <label for="cf-message">Message</label>
+                        <textarea id="cf-message" name="message" rows="6" required></textarea>
+                        <p class="field-error" id="cf-message-error"></p>
+                    </div>
+                    <button type="submit" class="btn btn-gold">Write the email</button>
+                    <p class="form-note" id="form-note" role="status" aria-live="polite">
+                        Opens your email app. Nothing is sent until you press send there.
+                    </p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="year">2026</span> Oluwaseun Oriji</p>
+            <a href="#top" class="text-link">Back to top</a>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </body>
 </html>
