@@ -1,27 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Seun Oriji | Developer</title>
-    <meta name="description" content="Oluwaseun (Seun) Oriji builds web applications end to end, from the database to the interface. Creator of ArtSpace, a marketplace for African artists.">
-    <meta name="theme-color" content="#14213D">
-    <meta property="og:title" content="Seun Oriji | Developer">
-    <meta property="og:description" content="Web applications built end to end. Creator of ArtSpace, a marketplace for African artists.">
+    <title>Seun Oriji | Front-end Developer &amp; UI Designer</title>
+    <meta name="description" content="Oluwaseun (Seun) Oriji is a front-end developer and UI designer in Neath, UK. Creator of ArtSpace, a marketplace for African artists.">
+    <meta name="theme-color" content="#F6F7FB" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0E1330" media="(prefers-color-scheme: dark)">
+    <meta property="og:title" content="Seun Oriji | Front-end Developer & UI Designer">
+    <meta property="og:description" content="I design and build interfaces people enjoy using. Creator of ArtSpace, a marketplace for African artists.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://seun-oriji-portfolio.vercel.app/pic/og-card.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Oluwaseun Oriji: I build web applications end to end.">
+    <meta property="og:image:alt" content="Seun Oriji: I design and build interfaces people enjoy using.">
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:url" content="https://seun-oriji-portfolio.vercel.app/">
     <link rel="canonical" href="https://seun-oriji-portfolio.vercel.app/">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314213D'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-weight='700' fill='%23D9B45A' text-anchor='middle'%3ESO%3C/text%3E%3C/svg%3E">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%233355FF'/%3E%3Ccircle cx='48' cy='16' r='9' fill='%23FFC53D'/%3E%3Ctext x='30' y='45' font-family='Arial,sans-serif' font-size='30' font-weight='800' fill='white' text-anchor='middle'%3ESO%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="theme-init.js"></script>
     <link rel="stylesheet" href="styles.css">
-    <script>document.documentElement.classList.add("js");</script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -30,7 +31,7 @@
       "alternateName": "Seun Oriji",
       "url": "https://seun-oriji-portfolio.vercel.app/",
       "image": "https://seun-oriji-portfolio.vercel.app/pic/seun-portrait.jpg",
-      "jobTitle": "Web developer",
+      "jobTitle": "Front-end Developer and UI Designer",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Neath",
@@ -52,244 +53,333 @@
 
     <header class="site-header" id="top">
         <div class="container header-inner">
-            <a href="#top" class="wordmark">Seun Oriji</a>
-
-            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-                <span class="menu-toggle-bars" aria-hidden="true"></span>
-                <span class="visually-hidden">Menu</span>
-            </button>
+            <a href="#top" class="wordmark"><span class="wordmark-dot" aria-hidden="true"></span>Seun Oriji</a>
 
             <nav id="site-nav" class="site-nav" aria-label="Main">
                 <ul>
                     <li><a href="#work">Work</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#playground">Playground</a></li>
+                    <li><a href="#about">About</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
+
+            <div class="header-tools">
+                <button class="theme-toggle" type="button" aria-pressed="false">
+                    <svg class="icon-sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+                    <svg class="icon-moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg>
+                    <span class="visually-hidden">Dark theme</span>
+                </button>
+                <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+                    <span class="menu-toggle-bars" aria-hidden="true"></span>
+                    <span class="visually-hidden">Menu</span>
+                </button>
+            </div>
         </div>
     </header>
 
     <main id="main">
-        <!-- Intro -->
-        <section class="intro" aria-labelledby="intro-title">
-            <div class="container intro-grid">
-                <div class="intro-text">
-                    <h1 id="intro-title" class="intro-name">Oluwaseun<br>Oriji</h1>
-                    <p class="intro-lede">
-                        I build web applications end to end, from the database to the screen people use.
-                        My latest is ArtSpace, a marketplace where African artists sell their work and
-                        collectors buy it.
-                    </p>
-                    <p class="intro-detail">
-                        Computer Science graduate (Babcock University, 2024) based in Neath, United Kingdom.
-                        I work in TypeScript, React and Python, and I'm open to developer roles and freelance projects.
+        <!-- Hero -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <p class="status"><span class="status-dot" aria-hidden="true"></span>Open to front-end roles in the UK and remote</p>
+                    <h1 id="hero-title" class="hero-title">I design and build interfaces people <span class="scribble">enjoy</span> using.</h1>
+                    <p class="hero-lede">
+                        I'm Seun Oriji, a front-end developer and UI designer in Neath, UK.
+                        I take products from a sketch to a live, working app. My latest,
+                        ArtSpace, is a marketplace where African artists sell their work.
                     </p>
 
                     <div class="actions">
                         <a href="#work" class="btn btn-primary">See my work</a>
-                        <a href="assets/Seun-Oriji-CV.pdf" class="btn btn-ghost" download>Download CV (PDF)</a>
+                        <a href="assets/Seun-Oriji-CV.pdf" class="btn btn-secondary" download>Download CV</a>
                     </div>
 
                     <ul class="profile-links" aria-label="Profiles">
-                        <li>
-                            <a href="https://github.com/SeunOriji" target="_blank" rel="noopener noreferrer">
-                                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
-                                GitHub
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://www.linkedin.com/in/oluwaseun-oriji-782288360/" target="_blank" rel="noopener noreferrer">
-                                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2ZM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2ZM7.1 20.5H3.5V9h3.6v11.5ZM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0Z"/></svg>
-                                LinkedIn
-                            </a>
-                        </li>
-                        <li>
-                            <a href="mailto:seunoriji66@gmail.com">
-                                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5h20v14H2V5Zm2 2v.3l8 5.3 8-5.3V7H4Zm16 2.7-8 5.3-8-5.3V17h16V9.7Z"/></svg>
-                                Email
-                            </a>
-                        </li>
+                        <li><a href="https://github.com/SeunOriji" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                        <li><a href="https://www.linkedin.com/in/oluwaseun-oriji-782288360/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li><a href="mailto:seunoriji66@gmail.com">Email</a></li>
                     </ul>
                 </div>
 
-                <figure class="portrait">
-                    <picture>
-                        <source srcset="pic/seun-portrait.webp" type="image/webp">
-                        <img src="pic/seun-portrait.jpg" alt="Seun Oriji" width="640" height="919">
-                    </picture>
-                </figure>
-            </div>
-        </section>
-
-        <!-- Featured project -->
-        <section id="work" class="feature" aria-labelledby="feature-title">
-            <div class="container">
-                <h2 class="section-title section-title-light">Selected work</h2>
-
-                <article class="feature-grid">
-                    <a class="browser" href="https://art-space-two.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open the live ArtSpace site (opens in a new tab)">
-                        <span class="browser-bar" aria-hidden="true">
-                            <span class="browser-dots"><i></i><i></i><i></i></span>
-                            <span class="browser-url">art-space-two.vercel.app</span>
-                        </span>
+                <div class="hero-art" id="hero-art">
+                    <div class="hero-blob" aria-hidden="true"></div>
+                    <figure class="hero-photo">
                         <picture>
-                            <source srcset="pic/artspace.webp" type="image/webp">
-                            <img src="pic/artspace.jpg" alt="The ArtSpace home page: a dark page with the headline 'Where African art finds its global voice' beside a featured artwork" width="1600" height="1000" loading="lazy">
+                            <source srcset="pic/seun-portrait.webp" type="image/webp">
+                            <img src="pic/seun-portrait.jpg" alt="Seun Oriji" width="640" height="919">
                         </picture>
-                    </a>
+                    </figure>
 
-                    <div class="feature-text">
-                        <h3 id="feature-title" class="feature-name">ArtSpace</h3>
-                        <p class="feature-summary">
-                            A marketplace where African artists show and sell their work, take commissions
-                            and run events, and where collectors discover and buy it. Live and in use.
-                        </p>
-
-                        <h4 class="feature-sub">What I built</h4>
-                        <ul class="feature-list">
-                            <li>Two signed-in areas, one for artists and one for collectors, with portfolios, a marketplace, commissions, events and messaging.</li>
-                            <li>The backend in the same Next.js app: server actions over a Postgres database, with SQL migrations.</li>
-                            <li>Accounts and sign-in with Clerk, artist verification with private document uploads, and file storage for photos and video.</li>
-                            <li>Deployment on Vercel, with each area's data kept in sync with the server while the tab is open.</li>
-                        </ul>
-
-                        <ul class="stack" aria-label="Built with">
-                            <li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>Tailwind CSS</li><li>Neon Postgres</li><li>Clerk</li><li>Vercel Blob</li>
-                        </ul>
-
-                        <div class="actions">
-                            <a href="https://art-space-two.vercel.app" class="btn btn-gold" target="_blank" rel="noopener noreferrer">Open the live site</a>
-                            <a href="https://github.com/SeunOriji/ArtSpace" class="btn btn-ghost-light" target="_blank" rel="noopener noreferrer">Read the code</a>
-                        </div>
+                    <!-- Draggable stickers: decoration that doubles as a tiny interaction demo -->
+                    <div class="sticker sticker-star" data-depth="18" aria-hidden="true">
+                        <svg viewBox="0 0 100 100"><path d="M50 4l11 30 32 2-25 20 9 31-27-18-27 18 9-31L7 36l32-2z"/></svg>
                     </div>
-                </article>
+                    <div class="sticker sticker-pill" data-depth="10" aria-hidden="true">UI / UX</div>
+                    <div class="sticker sticker-half" data-depth="24" aria-hidden="true"></div>
+                    <div class="sticker sticker-code" data-depth="14" aria-hidden="true">&lt;/&gt;</div>
+                    <div class="sticker sticker-cursor" data-depth="8" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M3 2l7.5 19 2.6-7.9L21 10.5z"/></svg>
+                        <span>Seun</span>
+                    </div>
+                    <p class="hero-hint" aria-hidden="true">Psst: the stickers can be dragged.</p>
+                </div>
             </div>
         </section>
 
-        <!-- More projects -->
-        <section class="projects" aria-labelledby="projects-title">
+        <!-- Skills marquee -->
+        <div class="marquee" aria-label="Tools I use">
+            <ul class="marquee-track">
+                <li>TypeScript</li><li>React</li><li>Next.js</li><li>Tailwind CSS</li><li>Figma</li><li>UI design</li><li>Design systems</li><li>Accessibility</li><li>Python</li><li>FastAPI</li><li>Postgres</li><li>Vercel</li>
+            </ul>
+            <ul class="marquee-track" aria-hidden="true">
+                <li>TypeScript</li><li>React</li><li>Next.js</li><li>Tailwind CSS</li><li>Figma</li><li>UI design</li><li>Design systems</li><li>Accessibility</li><li>Python</li><li>FastAPI</li><li>Postgres</li><li>Vercel</li>
+            </ul>
+        </div>
+
+        <!-- Work -->
+        <section id="work" class="work" aria-labelledby="work-title">
             <div class="container">
-                <h2 id="projects-title" class="section-title">More projects</h2>
+                <div class="section-head">
+                    <h2 id="work-title" class="section-title">Selected work</h2>
+                    <p class="section-intro">Products I designed and built, from a live marketplace to the practice pieces that got me there.</p>
+                </div>
 
-                <ul class="project-list">
-                    <li class="project">
-                        <div class="project-thumb project-thumb-text" aria-hidden="true"><span>KYC</span></div>
-                        <div class="project-body">
+                <div class="bento">
+                    <!-- ArtSpace -->
+                    <article class="tile tile-artspace">
+                        <div class="tile-text">
+                            <p class="tile-tag">Live product</p>
+                            <h3>ArtSpace</h3>
+                            <p>A marketplace where African artists show and sell their work, take commissions and run events, and where collectors discover and buy it.</p>
+                            <ul class="chips" aria-label="Built with">
+                                <li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>Tailwind</li><li>Postgres</li><li>Clerk</li>
+                            </ul>
+                            <div class="tile-links">
+                                <a href="https://art-space-two.vercel.app" class="btn btn-light" target="_blank" rel="noopener noreferrer">Open the live site</a>
+                                <a href="https://github.com/SeunOriji/ArtSpace" class="link-light" target="_blank" rel="noopener noreferrer">Read the code</a>
+                            </div>
+                        </div>
+                        <a class="browser" href="https://art-space-two.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open the live ArtSpace site (opens in a new tab)">
+                            <span class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>art-space-two.vercel.app</span></span>
+                            <picture>
+                                <source srcset="pic/artspace.webp" type="image/webp">
+                                <img src="pic/artspace.jpg" alt="The ArtSpace home page: a dark page with the headline 'Where African art finds its global voice' beside a featured artwork" width="1600" height="1000" loading="lazy">
+                            </picture>
+                        </a>
+                        <details class="tile-more">
+                            <summary>What I built</summary>
+                            <ul>
+                                <li>Two signed-in areas, one for artists and one for collectors: portfolios, marketplace, commissions, events and messaging.</li>
+                                <li>The backend in the same Next.js app: server actions over Postgres, with SQL migrations.</li>
+                                <li>Sign-in with Clerk, artist verification with private document uploads, and photo and video storage.</li>
+                                <li>The visual design: a warm dark palette, type pairing and components, all set as Tailwind tokens.</li>
+                            </ul>
+                        </details>
+                    </article>
+
+                    <!-- Banking -->
+                    <article class="tile tile-bank">
+                        <div class="phone" aria-hidden="true">
+                            <div class="phone-screen">
+                                <p class="phone-title">Verify your identity</p>
+                                <div class="phone-field"><span>NIN</span><b>•••• ••• 4821</b></div>
+                                <div class="phone-field"><span>BVN</span><b>•••• ••• 0937</b></div>
+                                <div class="phone-check"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Identity verified</div>
+                            </div>
+                        </div>
+                        <div class="tile-text">
                             <h3>Banking app with KYC checks</h3>
-                            <p>An API for registration, sign-in with hashed passwords and tokens, and a simulated Know Your Customer check against demo NIN and BVN numbers. User records and KYC status live in Postgres, with schema changes managed as migrations.</p>
-                            <p class="project-stack">Python, FastAPI, SQLAlchemy, Alembic, PostgreSQL, JWT</p>
+                            <p>Registration, secure sign-in and a simulated identity check against demo NIN and BVN numbers, on a FastAPI and Postgres backend.</p>
+                            <a href="https://github.com/SeunOriji/Banking" class="tile-link" target="_blank" rel="noopener noreferrer">Code on GitHub<span class="visually-hidden">: Banking app</span></a>
                         </div>
-                        <a class="project-link" href="https://github.com/SeunOriji/Banking" target="_blank" rel="noopener noreferrer">Code on GitHub<span class="visually-hidden">: Banking app</span></a>
-                    </li>
+                    </article>
 
-                    <li class="project">
-                        <div class="project-thumb project-thumb-text" aria-hidden="true"><svg class="wave" viewBox="0 0 120 40"><path d="M0 20h14l4-12 5 24 5-18 4 12 4-6h14l3-3 3 6 3-3h60" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
-                        <div class="project-body">
+                    <!-- Noise canceller -->
+                    <article class="tile tile-noise">
+                        <div class="wave-box">
+                            <svg class="wave" viewBox="0 0 300 80" aria-hidden="true">
+                                <path class="wave-noisy" d="M0 40 L10 22 L18 58 L26 14 L34 66 L42 30 L50 50 L58 8 L66 72 L74 26 L82 54 L90 18 L98 62 L106 34 L114 46 L122 12 L130 68 L138 28 L146 52 L154 20 L162 60 L170 36 L178 44 L186 10 L194 70 L202 24 L210 56 L218 16 L226 64 L234 32 L242 48 L250 14 L258 66 L266 30 L274 50 L282 22 L290 58 L300 40"/>
+                                <path class="wave-clean" d="M0 40 C 25 14, 50 14, 75 40 S 125 66, 150 40 S 200 14, 225 40 S 275 66, 300 40"/>
+                            </svg>
+                            <label class="switch">
+                                <input type="checkbox" id="noise-switch">
+                                <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+                                <span class="switch-label">Noise reduction</span>
+                            </label>
+                        </div>
+                        <div class="tile-text">
                             <h3>Real-time noise canceller</h3>
-                            <p>A desktop app that cleans background noise out of a live microphone and passes it to a virtual mic, so calls in Zoom, Discord or OBS sound clearer. Audio runs on its own thread so the window stays responsive.</p>
-                            <p class="project-stack">Python, Tkinter, sounddevice, noisereduce, NumPy</p>
+                            <p>A desktop app that cleans background noise out of a live microphone for Zoom, Discord or OBS.</p>
+                            <a href="https://github.com/SeunOriji/Noise-cancellation-tool" class="tile-link" target="_blank" rel="noopener noreferrer">Code on GitHub<span class="visually-hidden">: noise canceller</span></a>
                         </div>
-                        <a class="project-link" href="https://github.com/SeunOriji/Noise-cancellation-tool" target="_blank" rel="noopener noreferrer">Code on GitHub<span class="visually-hidden">: noise canceller</span></a>
-                    </li>
+                    </article>
 
-                    <li class="project">
+                    <!-- Landing page study -->
+                    <article class="tile tile-landing">
                         <picture>
                             <source srcset="pic/tesla-replica.webp" type="image/webp">
-                            <img class="project-thumb" src="pic/tesla-replica.jpg" alt="" width="1200" height="586" loading="lazy">
+                            <img class="tile-shot" src="pic/tesla-replica.jpg" alt="" width="1200" height="586" loading="lazy">
                         </picture>
-                        <div class="project-body">
+                        <div class="tile-text">
                             <h3>Car maker landing page study</h3>
-                            <p>A recreation of a car manufacturer's landing page, built to practise full-screen hero sections, layout and responsive behaviour in plain HTML and CSS.</p>
-                            <p class="project-stack">HTML, CSS</p>
+                            <p>Full-screen hero sections and responsive layout in plain HTML and CSS.</p>
+                            <a href="https://github.com/SeunOriji/Tesla-Copy" class="tile-link" target="_blank" rel="noopener noreferrer">Code on GitHub<span class="visually-hidden">: landing page study</span></a>
                         </div>
-                        <a class="project-link" href="https://github.com/SeunOriji/Tesla-Copy" target="_blank" rel="noopener noreferrer">Code on GitHub<span class="visually-hidden">: landing page study</span></a>
-                    </li>
+                    </article>
 
-                    <li class="project">
+                    <!-- Music academy -->
+                    <article class="tile tile-music">
                         <picture>
                             <source srcset="pic/music-academy.webp" type="image/webp">
-                            <img class="project-thumb" src="pic/music-academy.jpg" alt="" width="1200" height="560" loading="lazy">
+                            <img class="tile-shot" src="pic/music-academy.jpg" alt="" width="1200" height="560" loading="lazy">
                         </picture>
-                        <div class="project-body">
+                        <div class="tile-text">
                             <h3>Music academy sign-up</h3>
-                            <p>Registration and login pages for a music academy, focused on form layout and a full-bleed illustrated background.</p>
-                            <p class="project-stack">HTML, CSS</p>
+                            <p>Registration and login pages with a full-bleed illustrated background.</p>
+                            <a href="https://github.com/SeunOriji/Music" class="tile-link" target="_blank" rel="noopener noreferrer">Code on GitHub<span class="visually-hidden">: music academy sign-up</span></a>
                         </div>
-                        <a class="project-link" href="https://github.com/SeunOriji/Music" target="_blank" rel="noopener noreferrer">Code on GitHub<span class="visually-hidden">: music academy sign-up</span></a>
-                    </li>
-                </ul>
-
-                <p class="more">
-                    Everything else is on <a href="https://github.com/SeunOriji" target="_blank" rel="noopener noreferrer">my GitHub profile</a>.
-                </p>
+                    </article>
+                </div>
             </div>
         </section>
 
-        <!-- Skills -->
-        <section id="skills" class="skills" aria-labelledby="skills-title">
+        <!-- Playground -->
+        <section id="playground" class="playground" aria-labelledby="playground-title">
             <div class="container">
-                <h2 id="skills-title" class="section-title">Skills</h2>
+                <div class="section-head">
+                    <h2 id="playground-title" class="section-title">Playground</h2>
+                    <p class="section-intro">A few components I designed and coded. Go ahead and try them: everything here is live HTML, CSS and JavaScript.</p>
+                </div>
 
-                <div class="skills-grid">
-                    <div class="skill-group">
-                        <h3>Building for the web</h3>
-                        <p>TypeScript, JavaScript, React, Next.js, Node.js, HTML and CSS, Tailwind CSS, REST APIs, Postgres and SQL.</p>
+                <div class="play-grid">
+                    <!-- Token tuner -->
+                    <div class="play-card play-tuner">
+                        <h3>Tune a card</h3>
+                        <div class="tuner-preview" id="tuner-preview">
+                            <div class="mini-card">
+                                <div class="mini-art" aria-hidden="true"></div>
+                                <div class="mini-body">
+                                    <p class="mini-title">Morning in Lagos</p>
+                                    <p class="mini-meta">Acrylic on canvas, 60 × 90 cm</p>
+                                    <span class="mini-price">£420</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tuner-controls">
+                            <label for="radius-range">Corner radius <output id="radius-out" for="radius-range">16px</output></label>
+                            <input type="range" id="radius-range" min="0" max="32" value="16">
+                            <fieldset class="swatches">
+                                <legend>Accent colour</legend>
+                                <label class="swatch sw-cobalt"><input type="radio" name="accent" value="cobalt" checked><span class="visually-hidden">Cobalt</span></label>
+                                <label class="swatch sw-coral"><input type="radio" name="accent" value="coral"><span class="visually-hidden">Coral</span></label>
+                                <label class="swatch sw-sun"><input type="radio" name="accent" value="sun"><span class="visually-hidden">Sunflower</span></label>
+                                <label class="swatch sw-mint"><input type="radio" name="accent" value="mint"><span class="visually-hidden">Mint</span></label>
+                            </fieldset>
+                        </div>
                     </div>
-                    <div class="skill-group">
-                        <h3>Python, data and AI</h3>
-                        <p>Python, Flask and FastAPI, data collection and cleaning, model training and evaluation, data visualisation, and connecting apps to AI model APIs.</p>
+
+                    <!-- Buttons with states -->
+                    <div class="play-card play-buttons">
+                        <h3>Buttons with feedback</h3>
+                        <p>A save button that shows it's working, then confirms.</p>
+                        <button type="button" class="btn btn-primary save-btn" id="save-btn">
+                            <span class="save-label">Save changes</span>
+                        </button>
+                        <p class="play-status" id="save-status" role="status" aria-live="polite"></p>
                     </div>
-                    <div class="skill-group">
-                        <h3>Design and delivery</h3>
-                        <p>UI and UX design in Figma, Git and GitHub, deployment on Vercel, technical writing, and coordinating teams and events.</p>
+
+                    <!-- Like -->
+                    <div class="play-card play-like">
+                        <h3>A like that feels good</h3>
+                        <button type="button" class="like-btn" id="like-btn" aria-pressed="false">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.4C.9 8 3.1 4 6.9 4c2.1 0 3.7 1.2 5.1 3 1.4-1.8 3-3 5.1-3 3.8 0 6 4 4.5 7.6C19.5 16.4 12 21 12 21Z"/></svg>
+                            <span class="like-count" id="like-count">128</span>
+                            <span class="visually-hidden">likes. Like this artwork</span>
+                        </button>
+                    </div>
+
+                    <!-- Colour tokens -->
+                    <div class="play-card play-tokens">
+                        <h3>This site's colour tokens</h3>
+                        <p>Click a colour to copy its hex code.</p>
+                        <ul class="tokens">
+                            <li><button type="button" class="token" data-hex="#3355FF" data-name="Cobalt"><span>Cobalt</span><code>#3355FF</code></button></li>
+                            <li><button type="button" class="token" data-hex="#FF5E5B" data-name="Coral"><span>Coral</span><code>#FF5E5B</code></button></li>
+                            <li><button type="button" class="token" data-hex="#FFC53D" data-name="Sunflower"><span>Sunflower</span><code>#FFC53D</code></button></li>
+                            <li><button type="button" class="token" data-hex="#2ED3A0" data-name="Mint"><span>Mint</span><code>#2ED3A0</code></button></li>
+                            <li><button type="button" class="token" data-hex="#121A3B" data-name="Ink"><span>Ink</span><code>#121A3B</code></button></li>
+                        </ul>
+                        <p class="play-status" id="token-status" role="status" aria-live="polite"></p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Experience -->
-        <section id="experience" class="experience" aria-labelledby="experience-title">
-            <div class="container experience-grid">
-                <div>
-                    <h2 id="experience-title" class="section-title">Experience</h2>
-
-                    <ol class="timeline">
-                        <li>
-                            <p class="when">2025</p>
-                            <h3>National Youth Service, National Information Technology Development Agency (NITDA)</h3>
-                            <p>IT support and automation during national service. Built internal tools that took routine tasks off the team, and led research work.</p>
-                        </li>
-                        <li>
-                            <p class="when">Jan – Jun 2023</p>
-                            <h3>IT Personnel, Khemsafe Institute of Technology</h3>
-                            <p>Set up and troubleshot the campus network, trained interns on security practice and documentation, and assisted with teaching.</p>
-                        </li>
-                        <li>
-                            <p class="when">2020 – 2024</p>
-                            <h3>B.Sc. Computer Science (Technology), Babcock University</h3>
-                            <p>Final-year and course projects included a sign-language translator using computer vision, and a local transport guide in React with live route data and a chatbot.</p>
-                        </li>
-                        <li>
-                            <p class="when">Since 2020</p>
-                            <h3>Programme coordination volunteer, Blessed Touch Orphanage Home</h3>
-                            <p>Plan and run events of up to 450 people: logistics, team communication and working with partners.</p>
-                        </li>
-                    </ol>
+        <!-- About -->
+        <section id="about" class="about" aria-labelledby="about-title">
+            <div class="container">
+                <div class="section-head">
+                    <h2 id="about-title" class="section-title">About me</h2>
+                    <p class="section-intro">Computer Science graduate (Babcock University, 2024), now based in Neath, UK. I care about clear interfaces, fast pages and accessible design, and I'm just as happy in Figma as in the code.</p>
                 </div>
 
-                <aside class="certs" aria-labelledby="certs-title">
-                    <h3 id="certs-title">Certifications</h3>
-                    <ul>
-                        <li>Python Programming, NCAIR, 2025</li>
-                        <li>Data Science, NCAIR, 2025</li>
-                        <li>UI/UX Design, NCAIR, 2025</li>
-                        <li>Web Development, NCAIR, 2025</li>
-                        <li>Soft Skills, Jobberman, 2024</li>
-                        <li>B2B Leadership Masterclass, 2024</li>
-                    </ul>
-                    <a href="assets/Seun-Oriji-CV.pdf" class="text-link" download>Download the full CV (PDF)</a>
-                </aside>
+                <div class="about-grid">
+                    <div class="skill-cards">
+                        <div class="skill-card skill-design">
+                            <h3>Design</h3>
+                            <p>UI and UX design in Figma, design tokens and systems, typography and colour, responsive layouts and accessibility.</p>
+                        </div>
+                        <div class="skill-card skill-build">
+                            <h3>Front end</h3>
+                            <p>TypeScript, JavaScript, React, Next.js, HTML, CSS and Tailwind CSS, with motion and interaction done carefully.</p>
+                        </div>
+                        <div class="skill-card skill-ship">
+                            <h3>Back end and data</h3>
+                            <p>Node.js, Python, FastAPI and Flask, REST APIs, Postgres and SQL, data analysis and machine-learning basics, deployed on Vercel.</p>
+                        </div>
+                    </div>
+
+                    <div class="journey">
+                        <h3 class="journey-title">Experience</h3>
+                        <ol class="timeline">
+                            <li>
+                                <p class="when">2025</p>
+                                <h4>National Youth Service, NITDA</h4>
+                                <p>IT support and automation at the National Information Technology Development Agency. Built internal tools that took routine tasks off the team, and led research work.</p>
+                            </li>
+                            <li>
+                                <p class="when">Jan to Jun 2023</p>
+                                <h4>IT Personnel, Khemsafe Institute of Technology</h4>
+                                <p>Set up and troubleshot the campus network, trained interns on security and documentation, and assisted with teaching.</p>
+                            </li>
+                            <li>
+                                <p class="when">2020 to 2024</p>
+                                <h4>B.Sc. Computer Science (Technology), Babcock University</h4>
+                                <p>Projects included a sign-language translator using computer vision, and a React transport guide with live route data and a chatbot.</p>
+                            </li>
+                            <li>
+                                <p class="when">Since 2020</p>
+                                <h4>Programme coordination volunteer, Blessed Touch Orphanage Home</h4>
+                                <p>Plan and run events of up to 450 people: logistics, team communication and partners.</p>
+                            </li>
+                        </ol>
+
+                        <div class="certs">
+                            <h3>Certifications</h3>
+                            <ul class="chips chips-plain">
+                                <li>UI/UX Design, NCAIR 2025</li>
+                                <li>Web Development, NCAIR 2025</li>
+                                <li>Python Programming, NCAIR 2025</li>
+                                <li>Data Science, NCAIR 2025</li>
+                                <li>Soft Skills, Jobberman 2024</li>
+                                <li>B2B Leadership Masterclass 2024</li>
+                            </ul>
+                            <a href="assets/Seun-Oriji-CV.pdf" class="text-link" download>Download the full CV (PDF)</a>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -297,14 +387,14 @@
         <section id="contact" class="contact" aria-labelledby="contact-title">
             <div class="container contact-grid">
                 <div class="contact-text">
-                    <h2 id="contact-title" class="section-title section-title-light">Let's work together</h2>
-                    <p>Have a role, a project or a question? Email me directly, or use the form: it opens your email app with your message ready to send.</p>
+                    <h2 id="contact-title" class="contact-title">Let's build something good.</h2>
+                    <p>Hiring for a front-end or UI role, or have a project in mind? Email me, or use the form: it opens your email app with your message ready to send.</p>
 
                     <dl class="contact-details">
                         <div>
                             <dt>Email</dt>
                             <dd>
-                                <a href="mailto:seunoriji66@gmail.com" id="email-address">seunoriji66@gmail.com</a>
+                                <a href="mailto:seunoriji66@gmail.com">seunoriji66@gmail.com</a>
                                 <button type="button" class="copy-btn" data-copy="seunoriji66@gmail.com">Copy</button>
                                 <span class="copy-status" role="status" aria-live="polite"></span>
                             </dd>
@@ -337,10 +427,10 @@
                     </div>
                     <div class="field">
                         <label for="cf-message">Message</label>
-                        <textarea id="cf-message" name="message" rows="6" required></textarea>
+                        <textarea id="cf-message" name="message" rows="5" required></textarea>
                         <p class="field-error" id="cf-message-error"></p>
                     </div>
-                    <button type="submit" class="btn btn-gold">Write the email</button>
+                    <button type="submit" class="btn btn-primary">Write the email</button>
                     <p class="form-note" id="form-note" role="status" aria-live="polite">
                         Opens your email app. Nothing is sent until you press send there.
                     </p>
@@ -351,7 +441,7 @@
 
     <footer class="site-footer">
         <div class="container footer-inner">
-            <p>&copy; <span id="year">2026</span> Oluwaseun Oriji</p>
+            <p>&copy; <span id="year">2026</span> Oluwaseun Oriji. Designed and built by me.</p>
             <a href="#top" class="text-link">Back to top</a>
         </div>
     </footer>

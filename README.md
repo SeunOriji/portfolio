@@ -1,13 +1,14 @@
 # Seun Oriji: portfolio
 
-A single-page static site: `index.html`, `styles.css` and `script.js`. It needs no build step and no external services except Google Fonts.
+A single-page static site: `index.html`, `styles.css`, `script.js` and `theme-init.js` (applies the saved light/dark theme before the page paints). It needs no build step and no external services except Google Fonts.
 
 ## Sections
 
-- **Intro:** name, a short summary, links to the CV, GitHub, LinkedIn and email.
-- **Selected work:** ArtSpace, with a screenshot, what was built and links to the live site and code.
-- **More projects:** Banking/KYC API, noise canceller, a landing page study, and a music academy sign-up page. Each links to its GitHub repo.
-- **Skills, Experience, Certifications:** taken from the CV in `assets/Seun-Oriji-CV.pdf`.
+- **Hero:** headline, short intro, CV and profile links, and a portrait with draggable stickers (double-click a sticker to put it back).
+- **Selected work:** a bento grid. ArtSpace leads; the Banking tile has a phone mock-up drawn in CSS, and the noise-canceller tile has a working noise-reduction switch.
+- **Playground:** live components: a card tuner (corner radius and accent colour), a save button with loading and done states, a like button, and the site's colour tokens (click to copy).
+- **About:** skills, experience and certifications, taken from the CV in `assets/Seun-Oriji-CV.pdf`.
+- **Light and dark themes:** the toggle in the header; the choice is remembered.
 - **Contact:** email (with a copy button), phone and location. The form checks the fields, then opens the visitor's email app with the message filled in (`mailto:`). No form service or account is needed.
 
 ## Run it locally
@@ -26,7 +27,7 @@ Then open http://localhost:5510. Opening `index.html` directly also works, apart
 - **CV:** replace `assets/Seun-Oriji-CV.pdf` and keep the same file name, or change both links in `index.html`.
 - **New project:** copy one `<li class="project">` block in the "More projects" list.
 - **Contact email:** it appears in `index.html` (twice) and in `CONTACT_EMAIL` at the top of `script.js`.
-- **Colours and type:** the CSS variables at the top of `styles.css`.
+- **Colours and type:** the CSS variables at the top of `styles.css` (`[data-theme="dark"]` holds the dark theme). Fonts are Bricolage Grotesque and Instrument Sans from Google Fonts.
 
 ## Publishing
 
