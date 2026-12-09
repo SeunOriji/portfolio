@@ -615,3 +615,8 @@ a:hover { color: var(--ink); }
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { transition: none !important; }
 }
+
+/* ---------- 404 page ---------- */
+
+.not-found { padding-block: var(--section); min-height: 70vh; }
+.not-found p { font-size: var(--step-1); max-width: 32em; margin-bottom: 2rem; color: var(--slate); }
